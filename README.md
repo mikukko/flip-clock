@@ -30,3 +30,7 @@ npm run lint
 
 ### Customize configuration
 See [Configuration Reference](https://cli.vuejs.org/config/).
+
+## 许可
+
+本分支的 [MITNC-1.1](LICENSE) 仅适用于 mikukko 编写的 `Dockerfile` 和 `.dockerignore`。上游 [lufunc/timer](https://github.com/lufunc/timer) 的代码与资源由原作者保留权利。
